@@ -4,8 +4,10 @@ import { identity, dateLabel } from '@/lib/identity';
 import { metadata, profileSchema } from '@/lib/seo';
 import { BookEntry, JsonLd, RoleLinks } from '@/components/common';
 
-export const generateMetadata = () =>
-  metadata('Engineer, Author, Advocate', identity.person.shortBio, '/');
+export const generateMetadata = () => ({
+  ...metadata("A'râbi, Mohammad-Ali: Engineer, Author, Advocate", identity.person.shortBio, '/'),
+  title: { absolute: "A'râbi, Mohammad-Ali: Engineer, Author, Advocate" },
+});
 export default function Home() {
   const featuredVideo = identity.talks.find((talk) => talk.video)!;
   return (
