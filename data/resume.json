@@ -1,0 +1,537 @@
+{
+  "work": [
+    {
+      "name": "JobRad GmbH",
+      "position": "Senior Software Engineer",
+      "startDate": "2024-10",
+      "location": "Freiburg, Germany",
+      "highlights": [
+        "Driving architectural modernization and designing new microservices.",
+        "Driving code-quality standardization as a member of the Quality Guild.",
+        "Conducted an internal workshop and mentored senior engineers."
+      ],
+      "summary": "Python, Git, Docker, Odoo, PostgreSQL.",
+      "url": "https://www.jobrad.org/"
+    },
+    {
+      "name": "Haufe Akademie",
+      "position": "Senior Software Engineer",
+      "startDate": "2024-03",
+      "endDate": "2024-07",
+      "location": "Freiburg, Germany",
+      "highlights": ["Implemented a Next.js application with frontend and backend components."],
+      "url": "https://www.haufe-akademie.de/"
+    },
+    {
+      "name": "Jodel",
+      "position": "Senior Backend Engineer",
+      "startDate": "2022-07",
+      "endDate": "2024-02",
+      "location": "Berlin, Germany",
+      "highlights": [
+        "Developed Node.js backend features using TypeScript.",
+        "Migrated Kubernetes services from bare metal to AWS, reducing on-call alerts by 90%.",
+        "Created Helm charts and GitHub Actions pipelines; took on-call duty.",
+        "Conducted 30+ cultural and technical interviews as a member of the Engineering Hiring Committee."
+      ],
+      "summary": "AWS, Kubernetes, TypeScript, MongoDB, Node.js, Docker.",
+      "url": "https://jodel.com/"
+    },
+    {
+      "name": "AppTec GmbH",
+      "position": "Senior Software Engineer",
+      "startDate": "2019-08",
+      "endDate": "2022-07",
+      "location": "Freiburg, Germany",
+      "highlights": [
+        "Started a new project with a TypeScript/Node.js backend and Angular frontend.",
+        "Created and maintained CI/CD pipelines.",
+        "Created a small language with a type system and semantics to express user conditions."
+      ],
+      "url": "https://www.apptec360.com/"
+    },
+    {
+      "name": "Picnic Supermarkets",
+      "position": "Java Software Engineer",
+      "startDate": "2018-07",
+      "endDate": "2019-07",
+      "location": "Amsterdam, Netherlands",
+      "highlights": [
+        "Contributed to the cross-product platform in Java 8 and 11; reviewed pull requests and applicant code assignments."
+      ],
+      "url": "https://picnic.app/"
+    },
+    {
+      "name": "University of Freiburg, Programming Languages Lab",
+      "position": "Research Assistant / HiWi",
+      "startDate": "2017-02",
+      "endDate": "2018-07",
+      "location": "Freiburg, Germany",
+      "highlights": ["Used Coq to prove properties of programming languages."],
+      "url": "https://proglang.informatik.uni-freiburg.de/"
+    },
+    {
+      "name": "CafeBazaar",
+      "position": "Backend Developer",
+      "startDate": "2015-08",
+      "endDate": "2016-09",
+      "location": "Tehran, Iran",
+      "highlights": [
+        "Initiated keyword extraction and autocomplete modules using Elastic; Dockerized the project and installed GitLab CI.",
+        "Developed and deployed SEO improvements for Divar.ir.",
+        "Developed HR tools, negotiated with ATS companies, and organized hackathons, tech talks, and classes."
+      ]
+    },
+    {
+      "name": "Mobin IT Research Center",
+      "position": "Research Colleague / Java Developer / Big Data Analyst",
+      "startDate": "2013-09",
+      "endDate": "2015-09",
+      "location": "Tehran, Iran"
+    },
+    {
+      "name": "Idea Creation House",
+      "position": "Freelance Software Developer",
+      "startDate": "2012",
+      "endDate": "2015"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Freiburg",
+      "studyType": "Master of Science",
+      "area": "Computer Science",
+      "startDate": "2016-10",
+      "endDate": "2021-06"
+    },
+    {
+      "institution": "Sharif University of Technology",
+      "studyType": "Master's studies (discontinued)",
+      "area": "Mathematics",
+      "startDate": "2013-09",
+      "endDate": "2016-03"
+    },
+    {
+      "institution": "Shahid Beheshti University",
+      "studyType": "Bachelor of Science",
+      "area": "Mathematics",
+      "startDate": "2009-09",
+      "endDate": "2013-09"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Backend engineering",
+      "keywords": [
+        "Node.js",
+        "TypeScript",
+        "Python",
+        "Java",
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Next.js",
+        "Odoo",
+        "C",
+        "C++"
+      ]
+    },
+    {
+      "name": "Container and supply-chain security",
+      "keywords": [
+        "Docker",
+        "Kubernetes",
+        "DevSecOps",
+        "Software supply-chain security",
+        "SBOMs",
+        "Attestations"
+      ]
+    },
+    {
+      "name": "Architecture and delivery",
+      "keywords": [
+        "Microservices",
+        "AWS",
+        "Git",
+        "GitHub Actions",
+        "GitLab CI",
+        "Helm",
+        "CI/CD",
+        "Code quality"
+      ]
+    },
+    {
+      "name": "Developer advocacy and leadership",
+      "keywords": [
+        "Developer experience",
+        "Technical education",
+        "Community building",
+        "Documentation",
+        "Developer feedback (workshop evaluations)",
+        "Hands-on labs",
+        "Technical demos",
+        "Mentorship",
+        "Public speaking",
+        "Workshops"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Most Innovative Project",
+      "awarder": "JobRad GmbH",
+      "summary": "Awarded at the first JobRad hackathon."
+    },
+    {
+      "title": "Docker Community Leader Award",
+      "date": "2022",
+      "awarder": "Docker",
+      "summary": "Selected as the best Docker Community Leader of 2022.",
+      "url": "https://youtu.be/pNULIbFiWbE?si=VZ15RBRQ-4jztXnT"
+    }
+  ],
+  "publications": [
+    {
+      "name": "General Constraints in Embedded Machine Learning and How to Overcome Them - A Survey Paper",
+      "releaseDate": "2019-07",
+      "url": "https://doi.org/10.13140/RG.2.2.14747.21280",
+      "summary": "Co-authored with Viktoria Schwarz."
+    },
+    {
+      "name": "A Problem-Book for Smooth Manifold",
+      "releaseDate": "2015",
+      "summary": "Co-authored with F. Irani and S. Masoudian."
+    },
+    {
+      "name": "Categorial Grammars: From Leśniewski to Lambek",
+      "releaseDate": "2015"
+    },
+    {
+      "name": "Fast Pregroup Parsing Algorithm",
+      "releaseDate": "2015"
+    },
+    {
+      "name": "Erratum to: The Configuration Space Integral for Links in R³",
+      "publisher": "46th Annual Iranian Mathematics Conference",
+      "releaseDate": "2015",
+      "summary": "Co-authored with F. Irani."
+    },
+    {
+      "name": "A Proof Calculus Based on Nor for Propositional Logic",
+      "publisher": "45th Annual Iranian Mathematics Conference",
+      "releaseDate": "2014",
+      "summary": "Co-authored with F. Irani."
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "CNCF",
+      "position": "Chapter Organizer",
+      "startDate": "2025",
+      "url": "https://community.cncf.io/cloud-native-freiburg/",
+      "summary": "Built Cloud Native Freiburg with the DevOps meetup; organized local events and brought in guest speakers."
+    },
+    {
+      "organization": "Linux Foundation",
+      "position": "LFX Mentor",
+      "startDate": "2025",
+      "summary": "Guided 24 active open-source mentees; three graduated from the 2025 LFX cohort."
+    },
+    {
+      "organization": "Docker",
+      "position": "Docker Captain",
+      "startDate": "2023-03",
+      "summary": "Contributes to Docker guides and reference documentation through the official docs workgroup.",
+      "url": "https://www.docker.com/contributors/mohammad-ali-arabi/"
+    },
+    {
+      "organization": "Docker",
+      "position": "Docker Community Leader",
+      "startDate": "2022",
+      "summary": "Founded Docker Black Forest and organizes regular developer meetups in Freiburg."
+    },
+    {
+      "organization": "Snyk",
+      "position": "Former Snyk Ambassador",
+      "startDate": "2022",
+      "endDate": "2025"
+    },
+    {
+      "organization": "Journal of Soft Computing and Information Technology",
+      "position": "Journal Reviewer",
+      "startDate": "2015",
+      "endDate": "2017"
+    },
+    {
+      "organization": "Shahid Beheshti University, Mathematics Department journal",
+      "position": "Editor-in-Chief",
+      "startDate": "2012",
+      "endDate": "2012"
+    },
+    {
+      "organization": "NODET",
+      "position": "Computer Programming Instructor",
+      "startDate": "2009",
+      "endDate": "2013"
+    },
+    {
+      "organization": "NODET",
+      "position": "Teacher of Informatics Olympiad",
+      "startDate": "2009",
+      "endDate": "2009"
+    },
+    {
+      "organization": "Sampdia Magazine",
+      "position": "Editor-in-Chief",
+      "startDate": "2008",
+      "endDate": "2010"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Beyond SBOMs: The Future of Container Supply Chain Security",
+      "entity": "WeAreDevelopers World Congress",
+      "type": "Conference talk",
+      "startDate": "2026-07-10",
+      "roles": ["Speaker"],
+      "url": "https://containersecurity.dev/talk/beyond-sboms-wearedevelopers-2026",
+      "country": "Germany"
+    },
+    {
+      "name": "Dockerize Securely: SBOMs + Attestations + Bake",
+      "entity": "Jfokus",
+      "type": "Conference talk",
+      "startDate": "2026-02-03",
+      "roles": ["Speaker"],
+      "url": "https://containersecurity.dev/talk/dockerize-securely-jfokus-2026",
+      "country": "Sweden"
+    },
+    {
+      "name": "Node.js CI/CD Pipelines with GitHub",
+      "entity": "AppDevCon",
+      "type": "Conference talk",
+      "startDate": "2023-05-12",
+      "roles": ["Speaker"],
+      "url": "https://containersecurity.dev/talk/nodejs-cicd-appdevcon-2023",
+      "country": "Netherlands"
+    },
+    {
+      "name": "Dockerize Java Securely: SBOMs + Attestations + Cosign",
+      "entity": "BaselOne 2026",
+      "type": "Conference talk",
+      "startDate": "2026-10-15",
+      "roles": ["Speaker"],
+      "url": "https://containersecurity.dev/talk/dockerize-securely-baselone-2026",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Defense Against the Dark Arts: NPM Attack",
+      "entity": "enterJS 2026",
+      "type": "Conference talk",
+      "startDate": "2026-06-16",
+      "roles": ["Speaker"],
+      "url": "https://containersecurity.dev/talk/defense-against-the-dark-arts-npm-attack-enterjs-2026",
+      "country": "Germany"
+    },
+    {
+      "name": "Beyond SBOMs: The Future of Container Supply Chain Security",
+      "entity": "DevOpsDays Zurich 2026",
+      "type": "Conference talk",
+      "startDate": "2026-05-06",
+      "roles": ["Speaker"],
+      "url": "https://containersecurity.dev/talk/beyond-sboms-devopsdays-zurich-2026",
+      "country": "Switzerland"
+    },
+    {
+      "name": "Bake a Docker Cake",
+      "entity": "PlatformCon 2025",
+      "type": "Conference talk",
+      "startDate": "2025-06-27",
+      "roles": ["Speaker"],
+      "url": "https://containersecurity.dev/talk/bake-a-docker-cake-platformcon-2025",
+      "country": "Global"
+    },
+    {
+      "name": "How to Create New RxJS Operators",
+      "entity": "DevFest Nuremberg",
+      "type": "Conference talk",
+      "startDate": "2024-11-09",
+      "roles": ["Speaker"],
+      "url": "https://containersecurity.dev/talk/rxjs-operators-devfest-nuremberg-2024",
+      "country": "Germany"
+    },
+    {
+      "name": "Docker Commandos labs and demos",
+      "type": "Technical advocacy",
+      "description": "Created reusable security labs and Docker Labspace onboarding: SBOMs, attestations, scanning, and signing.",
+      "url": "https://github.com/DockerSecurity-io/commandos-v1.5",
+      "roles": ["Creator", "Workshop facilitator"]
+    },
+    {
+      "name": "Docker C++ documentation",
+      "type": "Technical advocacy",
+      "description": "Contributed multi-stage build guidance to the official Docker C++ guide.",
+      "url": "https://github.com/docker/docs/pull/21562",
+      "roles": ["Contributor"]
+    }
+  ],
+  "meta": {
+    "version": "1.0.0",
+    "presentations": {
+      "devrel": {
+        "label": "Developer Advocate | Docker Captain | Author",
+        "summary": "Engineer and developer advocate helping developers learn and adopt secure container workflows through hands-on labs, technical demos, documentation, and community programs. Combines developer education and engagement with over ten years of backend engineering experience.",
+        "selectedImpact": [
+          {
+            "title": "500,000 blog readers reached through technical writing.",
+            "url": "https://containersecurity.dev/blog"
+          },
+          {
+            "title": "Organized Docker community events with approximately 300 attendees.",
+            "url": "https://www.meetup.com/docker-black-forest/"
+          },
+          {
+            "title": "Rabobank security workshop: 26 participants; 21 five-star ratings.",
+            "url": "https://containersecurity.dev/workshop/rabobank-2026"
+          },
+          {
+            "title": "90% reduction in on-call alerts at Jodel through Kubernetes migration to AWS.",
+            "url": "https://jodel.com/"
+          }
+        ]
+      },
+      "backend": {
+        "label": "Senior Backend Engineer | Container & Cloud Security",
+        "summary": "Senior backend engineer specializing in container and cloud security, with over ten years of experience. Built a Nest.js/MongoDB microservice from scratch at JobRad; developed production TypeScript/Node.js features and handled database and Redis on-call incidents at Jodel. Combines backend delivery with internal CVE tooling, security initiatives, and implemented sandbox and supply-chain labs. Docker Captain and author of Docker and Kubernetes Security.",
+        "selectedImpact": [
+          {
+            "title": "90% fewer on-call alerts after migrating Jodel Kubernetes services to AWS.",
+            "url": "https://jodel.com/"
+          },
+          {
+            "title": "Independently built a two-day CVE tracking prototype used by engineering leads.",
+            "url": "https://www.jobrad.org/"
+          },
+          {
+            "title": "Established Git/GitLab, code review, CI pipelines, and TDD at AppTec.",
+            "url": "https://www.apptec360.com/"
+          }
+        ],
+        "projects": [
+          {
+            "title": "Asgard Sentinel — internal hackathon prototype",
+            "text": "Independently built in two days. A scheduled Nomad job scanned repository Docker images with Trivy and sent findings to the backend. Per-repository CVE reports and per-CVE affected-repository reports were used by engineering leads."
+          },
+          {
+            "title": "Docker Sandboxes (sbx) — implemented labs",
+            "text": "Built labs using sbx for AI-agent isolation, network allow/deny policies, and credential/secret binding. Packaged GitHub CLI in a custom Kit mixin and checked allowed and blocked requests.",
+            "url": "https://github.com/ContainerSecurity-dev/sbx-examples"
+          },
+          {
+            "title": "SIP — implemented supply-chain reference controls",
+            "text": "Built a Node.js sample and GitHub Actions checks for dependency age, disabled install scripts, non-root hardened runtimes, SBOM/provenance attestations, and fixable Critical CVEs. Addresses compromised packages, secret exposure, and vulnerable releases. Created complementary Docker Commandos scanning and signing labs.",
+            "url": "https://github.com/ContainerSecurity-dev/sip"
+          }
+        ],
+        "workHighlights": {
+          "Picnic Supermarkets": [
+            "Contributed to the cross-product platform in Java 8 and 11.",
+            "Reviewed pull requests.",
+            "Reviewed applicant code assignments."
+          ],
+          "JobRad GmbH": [
+            "Advocated microservices and built a backend service from scratch using Nest.js and MongoDB.",
+            "Founded the Security CoP to advance early CVE detection, monitoring, SBOM attestations across teams, and security education.",
+            "Advocated SBOM/provenance generation and GitHub Actions CVE checks that block merges on Critical vulnerabilities."
+          ],
+          "Jodel": [
+            "Developed production TypeScript/Node.js features; handled on-call incidents involving databases and Redis caches.",
+            "Migrated Kubernetes services from bare metal to AWS, reducing on-call alerts by 90%.",
+            "Created Helm charts and GitHub Actions CI/CD pipelines."
+          ],
+          "AppTec GmbH": [
+            "Introduced Git/GitLab in an SVN-based environment, plus ticketing, code review, and CI pipelines where none existed.",
+            "Established TDD and a 100% test-coverage requirement in a codebase with no existing tests.",
+            "Built a TypeScript/Node.js backend and designed a custom scripting language with a type system to validate user scripts."
+          ],
+          "University of Freiburg, Programming Languages Lab": [
+            "Used Coq to formally prove properties of programming languages in a research role."
+          ]
+        },
+        "skills": [
+          {
+            "name": "Backend engineering",
+            "keywords": [
+              "TypeScript",
+              "Node.js",
+              "Nest.js",
+              "Java",
+              "Python",
+              "PostgreSQL",
+              "MongoDB",
+              "Microservices"
+            ]
+          },
+          {
+            "name": "Production infrastructure and delivery",
+            "keywords": [
+              "AWS",
+              "Kubernetes",
+              "Redis",
+              "Docker",
+              "Helm",
+              "GitHub Actions",
+              "GitLab CI",
+              "CI/CD",
+              "On-call duty"
+            ]
+          },
+          {
+            "name": "Security implementation (projects and labs)",
+            "keywords": [
+              "Docker Sandboxes (sbx)",
+              "Network policies",
+              "Secret binding",
+              "Non-root hardened runtimes",
+              "SBOMs",
+              "Provenance attestations",
+              "Vulnerability gates",
+              "Trivy",
+              "Nomad (prototype)"
+            ]
+          },
+          {
+            "name": "Engineering practices and language design",
+            "keywords": [
+              "Git",
+              "Code review",
+              "TDD",
+              "Test-coverage gates",
+              "Custom scripting languages",
+              "Type systems",
+              "Coq (research)"
+            ]
+          }
+        ]
+      }
+    },
+    "selectedImpact": [
+      {
+        "title": "500,000 blog readers reached through technical writing.",
+        "url": "https://containersecurity.dev/blog"
+      },
+      {
+        "title": "Talks across 5 countries and hands-on security workshops.",
+        "url": "https://containersecurity.dev/talks"
+      },
+      {
+        "title": "Published Docker and Kubernetes Security; Best DevOps Books of the Year 2025 finalist.",
+        "url": "https://containersecurity.dev/docker-and-kubernetes-security"
+      },
+      {
+        "title": "90% reduction in on-call alerts at Jodel through Kubernetes migration to AWS.",
+        "url": "https://jodel.com/"
+      }
+    ]
+  }
+}

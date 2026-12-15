@@ -1,0 +1,39 @@
+{
+  "name": "aerabi.com",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . && tsx scripts/validate.ts",
+    "type-check": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "format": "prettier --write app components data lib scripts tests docs .github *.json *.ts *.mjs README.md",
+    "format:check": "prettier --check app components data lib scripts tests docs .github *.json *.ts *.mjs README.md",
+    "check:links": "tsx scripts/check-links.ts",
+    "check:freshness": "tsx scripts/validate.ts --freshness"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "@types/node": "22.19.11",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.3",
+    "eslint-config-next": "16.5.1",
+    "prettier": "3.8.1",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  },
+  "type": "module"
+}

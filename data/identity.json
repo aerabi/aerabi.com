@@ -1,0 +1,622 @@
+{
+  "asOf": "2026-12-14",
+  "reviewBy": "2027-01-15",
+  "url": "https://aerabi.com",
+  "person": {
+    "name": "Mohammad-Ali A’râbi",
+    "alternateName": "Mohammad-Ali A'râbi",
+    "jobTitle": "Senior Software Engineer",
+    "employer": "JobRad GmbH",
+    "location": "Freiburg im Breisgau, Germany",
+    "email": "mohammad-ali@aerabi.com",
+    "shortBio": "Mohammad-Ali A’râbi is a Senior Software Engineer at JobRad, a Docker Captain, and an author based in Freiburg, Germany. His work connects backend engineering, container and software supply-chain security, and practical developer education.",
+    "longBio": "With a background in mathematics and computer science, Mohammad-Ali builds backend systems and works on software architecture and secure delivery. His writing ranges from technical guides to fiction that teaches security through storytelling. He speaks at international developer conferences, teaches hands-on workshops, and founded Docker Black Forest. He also organizes Cloud Native Freiburg and is a former Snyk Ambassador.",
+    "focus": [
+      "Backend engineering",
+      "Software architecture",
+      "DevSecOps",
+      "Container security",
+      "Software supply-chain security",
+      "AI agent security"
+    ],
+    "sources": ["career", "docker", "sessionize", "cncf", "owner"]
+  },
+  "profiles": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/aerabi",
+      "sameAs": true
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/aerabi/",
+      "sameAs": true
+    },
+    {
+      "id": "sessionize",
+      "label": "Sessionize",
+      "url": "https://sessionize.com/aerabi/",
+      "sameAs": true
+    },
+    {
+      "id": "docker",
+      "label": "Docker Captain profile",
+      "url": "https://www.docker.com/captains/mohammad-ali-arabi/",
+      "sameAs": true
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "url": "https://aerabi.medium.com",
+      "sameAs": true
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@aerabi",
+      "sameAs": true
+    },
+    {
+      "id": "bluesky",
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/aerabi.com",
+      "sameAs": true
+    },
+    {
+      "id": "x",
+      "label": "X",
+      "url": "https://x.com/MohammadAliEN",
+      "sameAs": true
+    },
+    {
+      "id": "containersecurity",
+      "label": "ContainerSecurity.dev author profile",
+      "url": "https://containersecurity.dev/author",
+      "sameAs": true
+    }
+  ],
+  "credentials": [
+    {
+      "id": "docker-captain",
+      "title": "Docker Captain",
+      "status": "current",
+      "sources": ["docker"]
+    },
+    {
+      "id": "snyk-ambassador",
+      "title": "Former Snyk Ambassador",
+      "status": "former",
+      "sources": ["career", "owner"]
+    },
+    {
+      "id": "community",
+      "title": "Docker Black Forest founder · Cloud Native Freiburg organizer",
+      "status": "current",
+      "sources": ["docker", "cncf"]
+    }
+  ],
+  "pillars": [
+    {
+      "id": "engineer",
+      "title": "Engineer",
+      "description": "Backend systems, architecture, and secure software delivery. From TypeScript and Python services to container supply chains and AI agent isolation.",
+      "label": "Career & CVs",
+      "href": "/career/"
+    },
+    {
+      "id": "author",
+      "title": "Author",
+      "description": "Technical books, security research, and stories that make complex ideas approachable. Practical lessons for the people building and running software.",
+      "label": "Books & bibliography",
+      "href": "/books/"
+    },
+    {
+      "id": "advocate",
+      "title": "Advocate",
+      "description": "Docker Captain, international conference speaker, workshop instructor, and community organizer. Bringing engineering experience into the classroom and onto the stage.",
+      "label": "Speaking & workshops",
+      "href": "/#speaking"
+    }
+  ],
+  "books": [
+    {
+      "id": "dks",
+      "title": "Docker and Kubernetes Security",
+      "subtitle": "Container security from software supply chain to runtime",
+      "description": "A practical guide to securing container builds, delivery pipelines, and Kubernetes workloads.",
+      "status": "published",
+      "statusLabel": "Published · complete",
+      "edition": "1.0.1",
+      "datePublished": "2025-10",
+      "isbn": "979-8-31-384581-4",
+      "publisher": "Okterakt Verlag",
+      "image": "/assets/dks.webp",
+      "url": "https://containersecurity.dev/docker-and-kubernetes-security",
+      "leanpub": "https://leanpub.com/docker-and-kubernetes-security",
+      "completion": 100,
+      "completionAsOf": "2026-11-27",
+      "sources": ["dks", "dks-leanpub", "owner"]
+    },
+    {
+      "id": "bfs",
+      "title": "Black Forest Shadow",
+      "subtitle": "A Dark Fantasy Guide to Docker and Kubernetes Security",
+      "description": "A security lesson told through a dark fantasy adventure. The second edition adds Docker Sandboxes, AI agent security, and three bonus stories.",
+      "status": "published",
+      "statusLabel": "Published · complete",
+      "edition": "Second edition · v2.0.0",
+      "datePublished": "2026-11-13",
+      "isbn": "978-3-9828298-6-9",
+      "publisher": "Okterakt Verlag",
+      "image": "/assets/bfs.webp",
+      "url": "https://containersecurity.dev/black-forest-shadow",
+      "leanpub": "https://leanpub.com/black-forest-shadow",
+      "completion": 100,
+      "completionAsOf": "2026-11-28",
+      "firstEdition": {
+        "datePublished": "2026-03-13",
+        "isbn": "978-3-9828298-5-2"
+      },
+      "sources": ["bfs", "bfs-launch", "bfs-leanpub"]
+    },
+    {
+      "id": "asgard",
+      "title": "Black Forest Commandos: Asgard Mission",
+      "subtitle": "A Comic Book Guide to Container Security",
+      "description": "A visual introduction to container security through the Commandos’ mission in Asgard, based on the Docker Commandos workshops.",
+      "status": "published",
+      "statusLabel": "Published",
+      "edition": "1.0",
+      "datePublished": "2026-09",
+      "isbn": "978-3-9828298-7-6",
+      "publisher": "Okterakt Verlag",
+      "image": "/assets/asgard.webp",
+      "url": "https://containersecurity.dev/black-forest-commandos",
+      "sources": ["asgard"]
+    },
+    {
+      "id": "sbx",
+      "title": "Docker Sandboxes in Action",
+      "subtitle": "Secure AI Agents with SBX, Kits, and Cloud",
+      "description": "An upcoming practical guide to sandboxed development and AI coding agents. The early-access release contains the first two chapters.",
+      "status": "early-access",
+      "statusLabel": "In progress · early access",
+      "edition": "v0.0.1",
+      "completion": 10,
+      "completionAsOf": "2026-11-18",
+      "url": "https://leanpub.com/sbx-book",
+      "sources": ["sbx"]
+    }
+  ],
+  "awards": [
+    {
+      "id": "advocate-2026",
+      "year": 2026,
+      "category": "DevOps Advocate of the Year",
+      "nominee": "Mohammad-Ali A’râbi",
+      "status": "finalist",
+      "sources": ["dozen-2026"]
+    },
+    {
+      "id": "educator-2026",
+      "year": 2026,
+      "category": "DevOps Educator of the Year",
+      "nominee": "Mohammad-Ali A’râbi",
+      "status": "finalist",
+      "sources": ["dozen-2026"]
+    },
+    {
+      "id": "content-2026",
+      "year": 2026,
+      "category": "Best Independent DevOps Content or Educational Resource",
+      "nominee": "Black Forest Shadow",
+      "status": "finalist",
+      "sources": ["dozen-2026"]
+    },
+    {
+      "id": "community-2026",
+      "year": 2026,
+      "category": "Best DevOps Community Program or Event",
+      "nominee": "ContainerSecurity.dev",
+      "status": "finalist",
+      "sources": ["dozen-2026"]
+    },
+    {
+      "id": "book-2025",
+      "year": 2025,
+      "category": "Best DevOps Book of the Year",
+      "nominee": "Docker and Kubernetes Security",
+      "status": "finalist",
+      "sources": ["dozen-2025"]
+    }
+  ],
+  "talks": [
+    {
+      "id": "baselone-2026",
+      "title": "Dockerize Java Securely: SBOMs + Attestations + Cosign",
+      "event": "BaselOne",
+      "location": "Basel, Switzerland",
+      "date": "2026-10-15",
+      "kind": "Talk",
+      "url": "https://containersecurity.dev/talk/dockerize-securely-baselone-2026",
+      "sources": ["baselone"]
+    },
+    {
+      "id": "wad-2026",
+      "title": "Beyond SBOMs: The Future of Container Supply Chain Security",
+      "event": "WeAreDevelopers World Congress",
+      "location": "Berlin, Germany",
+      "date": "2026-07-10",
+      "kind": "Talk",
+      "url": "https://containersecurity.dev/talk/beyond-sboms-wearedevelopers-2026",
+      "sources": ["wad"]
+    },
+    {
+      "id": "enterjs-2026",
+      "title": "Defense Against the Dark Arts: NPM Attack",
+      "event": "enterJS",
+      "location": "Mannheim, Germany",
+      "date": "2026-06-16",
+      "kind": "Talk",
+      "url": "https://containersecurity.dev/talk/defense-against-the-dark-arts-npm-attack-enterjs-2026",
+      "sources": ["enterjs"]
+    },
+    {
+      "id": "jcon-2026",
+      "title": "Java Supply Chain Security with Docker",
+      "event": "JCON Europe",
+      "location": "Cologne, Germany",
+      "date": "2026-04-20",
+      "kind": "Workshop",
+      "url": "https://containersecurity.dev/workshop/jcon-europe-2026",
+      "sources": ["sessionize"]
+    },
+    {
+      "id": "rabobank-2026",
+      "title": "Docker Commandos v1.5",
+      "event": "Rabobank",
+      "location": "Netherlands",
+      "date": "2026-03-27",
+      "kind": "Workshop",
+      "url": "https://containersecurity.dev/workshop/rabobank-2026",
+      "sources": ["rabobank"]
+    },
+    {
+      "id": "jfokus-2026",
+      "title": "Dockerize Securely: SBOMs + Attestations + Bake",
+      "event": "Jfokus",
+      "location": "Stockholm, Sweden",
+      "date": "2026-02-03",
+      "kind": "Talk",
+      "url": "https://containersecurity.dev/talk/dockerize-securely-jfokus-2026",
+      "video": "https://www.youtube.com/watch?v=_SXz9TSz93w",
+      "sources": ["jfokus", "sessionize"]
+    }
+  ],
+  "publications": [
+    {
+      "id": "sandbox-kits",
+      "title": "Docker Sandbox Kits: A Hands-On Tutorial",
+      "publisher": "ContainerSecurity.dev",
+      "date": "2026-10-07",
+      "kind": "Self-published technical article",
+      "url": "https://containersecurity.dev/blog/docker-sandbox-kits-tutorial",
+      "sources": ["sandbox-article"]
+    },
+    {
+      "id": "sip",
+      "title": "SIP: Five Immediate Software Supply Chain Controls",
+      "publisher": "ContainerSecurity.dev",
+      "date": "2026-08-16",
+      "kind": "Self-published security research",
+      "url": "https://containersecurity.dev/blog/sip",
+      "sources": ["sip-article"]
+    },
+    {
+      "id": "whispering-jar",
+      "title": "The Whispering JAR: Java Security Lessons Hidden in a Fantasy Tale",
+      "publisher": "JAVAPRO",
+      "date": "2026-04-23",
+      "kind": "Contributed article",
+      "url": "https://javapro.io/2026/04/23/the-whispering-jar-java-security-lessons-hidden-in-a-fantasy-tale/",
+      "sources": ["javapro-jar"]
+    },
+    {
+      "id": "docker-commandos",
+      "title": "10 Docker Commandos: Docker Commands to Hunt the Predator",
+      "publisher": "JAVAPRO",
+      "date": "2026-03-19",
+      "kind": "Contributed article",
+      "url": "https://javapro.io/2026/03/19/10-docker-commandos-docker-commands-to-hunt-the-predator/",
+      "sources": ["javapro-commandos"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "sbx-examples",
+      "title": "Docker Sandboxes examples",
+      "description": "Three inspectable exercises: run a sandbox, compose a Kit, and build a GitHub CLI mixin. Companion code for the Sandbox Kits tutorial.",
+      "kind": "Public learning repository",
+      "url": "https://github.com/ContainerSecurity-dev/sbx-examples",
+      "sources": ["sbx-examples"]
+    },
+    {
+      "id": "sip-reference",
+      "title": "Security Immediate Plan",
+      "description": "A TypeScript application and delivery pipeline demonstrating dependency controls, hardened images, attestations, and vulnerability gates.",
+      "kind": "Public reference implementation",
+      "url": "https://github.com/ContainerSecurity-dev/sip",
+      "sources": ["sip-repo"]
+    },
+    {
+      "id": "commandos",
+      "title": "Docker Commandos labs",
+      "description": "Workshop exercises for SBOM generation, scanning, attestations, and image signing. Materials for learning by doing.",
+      "kind": "Public workshop materials",
+      "url": "https://github.com/DockerSecurity-io/commandos-v1.5",
+      "sources": ["commandos-repo"]
+    },
+    {
+      "id": "rxjsx",
+      "title": "RxJSx",
+      "description": "Open-source extensions for working with arrays and tuples in RxJS. Contributor to infrastructure, maintenance, and packaging; licensed under Apache 2.0.",
+      "kind": "Open-source library",
+      "url": "https://github.com/rxjsx/rxjsx",
+      "sources": ["rxjsx"]
+    }
+  ],
+  "coverage": [
+    {
+      "id": "dozen-announcement",
+      "title": "DevOps Dozen 2025 Finalists Announced",
+      "publisher": "DevOps.com",
+      "kind": "Award-organizer coverage",
+      "description": "Lists Docker and Kubernetes Security among the 2025 book finalists. DevOps.com and the awards share the Techstrong affiliation.",
+      "url": "https://devops.com/devops-dozen-2025-finalists-announced/",
+      "sources": ["dozen-2025"]
+    },
+    {
+      "id": "awesome-docker-security",
+      "title": "Awesome Docker Security",
+      "publisher": "myugan / GitHub contributors",
+      "kind": "Third-party resource listing",
+      "description": "Includes Docker and Kubernetes Security in its books list. A resource listing, rather than a book review or academic citation.",
+      "url": "https://github.com/myugan/awesome-docker-security#books",
+      "sources": ["awesome"]
+    }
+  ],
+  "newsletter": {
+    "title": "Docker Security Dispatch",
+    "description": "Notes on container security, supply-chain incidents, and the changing boundaries of AI-assisted development.",
+    "url": "https://www.linkedin.com/newsletters/docker-security-dispatch-7444856603549446144/",
+    "archive": "https://containersecurity.dev/blog/docker-security-dispatch-issue-9",
+    "sources": ["dispatch", "kit"],
+    "bookUpdates": "https://dockersecurity.kit.com/cc7db28d58"
+  },
+  "cvRoles": [
+    {
+      "id": "backend",
+      "label": "Backend engineering",
+      "description": "Backend delivery, production infrastructure, and security implementation.",
+      "url": "https://containersecurity.dev/cv?role=backend",
+      "pdf": "https://containersecurity.dev/cv-backend.pdf"
+    },
+    {
+      "id": "staff",
+      "label": "Staff engineering",
+      "description": "Architecture, technical direction, mentoring, and engineering practices.",
+      "url": "https://containersecurity.dev/cv?role=staff",
+      "pdf": "https://containersecurity.dev/cv-staff.pdf"
+    },
+    {
+      "id": "devrel",
+      "label": "Developer relations",
+      "description": "Developer education, workshops, documentation, and community building.",
+      "url": "https://containersecurity.dev/cv?role=devrel",
+      "pdf": "https://containersecurity.dev/cv-devrel.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "owner",
+      "label": "Owner confirmation · 14 December 2026",
+      "kind": "owner-confirmed",
+      "note": "Former Snyk Ambassador per task instruction; DKS version 1.0.1 explicitly confirmed in review."
+    },
+    {
+      "id": "career",
+      "label": "Existing professional CV",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/cv",
+      "note": "Employment and education from the existing resume.json. Employer outcomes remain self-reported; no new metrics added."
+    },
+    {
+      "id": "docker",
+      "label": "Official Docker Captain profile",
+      "kind": "official-recognition",
+      "url": "https://www.docker.com/captains/mohammad-ali-arabi/",
+      "note": "Confirms Captain status and community background. Its Jodel employer text is outdated; use the existing CV for current employment."
+    },
+    {
+      "id": "sessionize",
+      "label": "Sessionize speaker profile",
+      "kind": "self-published",
+      "url": "https://sessionize.com/aerabi/",
+      "note": "Confirms speaking topics and JobRad. Snyk wording is superseded by owner confirmation."
+    },
+    {
+      "id": "cncf",
+      "label": "Cloud Native Freiburg",
+      "kind": "official-community",
+      "url": "https://community.cncf.io/cloud-native-freiburg/"
+    },
+    {
+      "id": "dks",
+      "label": "Docker and Kubernetes Security · book record",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/docker-and-kubernetes-security",
+      "note": "Public edition 0.10.1 conflicts with owner-confirmed 1.0.1. Publication date retained at month precision."
+    },
+    {
+      "id": "dks-leanpub",
+      "label": "Docker and Kubernetes Security · Leanpub",
+      "kind": "publisher-listing",
+      "url": "https://leanpub.com/docker-and-kubernetes-security"
+    },
+    {
+      "id": "bfs",
+      "label": "Black Forest Shadow · book record",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/black-forest-shadow"
+    },
+    {
+      "id": "bfs-launch",
+      "label": "Black Forest Shadow second-edition announcement",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/blog/black-forest-shadow-second-edition-launch"
+    },
+    {
+      "id": "bfs-leanpub",
+      "label": "Black Forest Shadow · Leanpub",
+      "kind": "publisher-listing",
+      "url": "https://leanpub.com/black-forest-shadow"
+    },
+    {
+      "id": "asgard",
+      "label": "Asgard Mission · book record",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/black-forest-commandos",
+      "note": "September 2026 date retained at month precision."
+    },
+    {
+      "id": "sbx",
+      "label": "Docker Sandboxes in Action · Leanpub",
+      "kind": "publisher-listing",
+      "url": "https://leanpub.com/sbx-book",
+      "note": "Early access v0.0.1, 10% complete, updated 18 November 2026. No verified final publication date or ISBN."
+    },
+    {
+      "id": "dozen-2026",
+      "label": "DevOps Dozen 2026 · official finalists",
+      "kind": "official-recognition",
+      "url": "https://devopsdozen.com/finalists/community.html",
+      "note": "Four finalist nominations; no wins claimed. ContainerSecurity.dev is an independent project despite an employer label on the awards page."
+    },
+    {
+      "id": "dozen-2025",
+      "label": "DevOps.com · 2025 finalists announcement",
+      "kind": "award-organizer-coverage",
+      "url": "https://devops.com/devops-dozen-2025-finalists-announced/"
+    },
+    {
+      "id": "baselone",
+      "label": "BaselOne 2026 delivery record",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/talk/dockerize-securely-baselone-2026"
+    },
+    {
+      "id": "wad",
+      "label": "WeAreDevelopers 2026 delivery record",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/talk/beyond-sboms-wearedevelopers-2026"
+    },
+    {
+      "id": "enterjs",
+      "label": "enterJS 2026 delivery record",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/talk/defense-against-the-dark-arts-npm-attack-enterjs-2026"
+    },
+    {
+      "id": "rabobank",
+      "label": "Rabobank workshop delivery record",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/workshop/rabobank-2026"
+    },
+    {
+      "id": "jfokus",
+      "label": "Jfokus 2026 delivery record",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/talk/dockerize-securely-jfokus-2026"
+    },
+    {
+      "id": "sandbox-article",
+      "label": "Docker Sandbox Kits tutorial",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/blog/docker-sandbox-kits-tutorial"
+    },
+    {
+      "id": "sip-article",
+      "label": "SIP reference article",
+      "kind": "self-published",
+      "url": "https://containersecurity.dev/blog/sip"
+    },
+    {
+      "id": "javapro-jar",
+      "label": "JAVAPRO · The Whispering JAR",
+      "kind": "contributed-article",
+      "url": "https://javapro.io/2026/04/23/the-whispering-jar-java-security-lessons-hidden-in-a-fantasy-tale/"
+    },
+    {
+      "id": "javapro-commandos",
+      "label": "JAVAPRO · 10 Docker Commandos",
+      "kind": "contributed-article",
+      "url": "https://javapro.io/2026/03/19/10-docker-commandos-docker-commands-to-hunt-the-predator/"
+    },
+    {
+      "id": "sbx-examples",
+      "label": "SBX examples · source code",
+      "kind": "self-published",
+      "url": "https://github.com/ContainerSecurity-dev/sbx-examples",
+      "note": "Public repository; no license detected in GitHub metadata at audit time."
+    },
+    {
+      "id": "sip-repo",
+      "label": "SIP · source code",
+      "kind": "self-published",
+      "url": "https://github.com/ContainerSecurity-dev/sip",
+      "note": "Public repository; no license detected in GitHub metadata at audit time."
+    },
+    {
+      "id": "commandos-repo",
+      "label": "Docker Commandos · source code",
+      "kind": "self-published",
+      "url": "https://github.com/DockerSecurity-io/commandos-v1.5"
+    },
+    {
+      "id": "awesome",
+      "label": "Awesome Docker Security · books list",
+      "kind": "third-party-listing",
+      "url": "https://github.com/myugan/awesome-docker-security#books"
+    },
+    {
+      "id": "dispatch",
+      "label": "Docker Security Dispatch · newsletter",
+      "kind": "self-published",
+      "url": "https://www.linkedin.com/newsletters/docker-security-dispatch-7444856603549446144/",
+      "note": "LinkedIn blocks automated profile retrieval; cross-checked newsletter URL against the public GitHub profile and article series."
+    },
+    {
+      "id": "rxjsx",
+      "label": "RxJSx repository and contributor credits",
+      "kind": "open-source-project",
+      "url": "https://github.com/rxjsx/rxjsx",
+      "note": "Repository license and all-contributors record confirm the project and contribution areas. No adoption or recent-release claims are made."
+    },
+    {
+      "id": "docker-cpp",
+      "label": "Docker C++ guide · merged contribution",
+      "kind": "official-contribution",
+      "url": "https://github.com/docker/docs/pull/21562",
+      "note": "Merged 27 February 2025. The former docs.docker.com/guides/cpp/ URL returned 404 during this audit; the CV now links to the contribution record."
+    },
+    {
+      "id": "kit",
+      "label": "Existing book and workshop email signup",
+      "kind": "self-published",
+      "url": "https://dockersecurity.kit.com/cc7db28d58",
+      "note": "The existing Kit form from the former homepage is retained as a hosted signup link. This is separate from the LinkedIn Docker Security Dispatch subscription."
+    }
+  ]
+}
