@@ -1,7 +1,19 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import localFont from 'next/font/local';
 import { identity } from '@/lib/identity';
 import './globals.css';
+
+const blackletter = localFont({
+  src: '../public/fonts/pirata-one.ttf',
+  variable: '--font-blackletter',
+  display: 'swap',
+});
+const oldPrint = localFont({
+  src: '../public/fonts/im-fell-english-sc.ttf',
+  variable: '--font-old-print',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(identity.url),
@@ -16,7 +28,7 @@ export const metadata: Metadata = {
 export default function Layout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body>
+      <body className={`${blackletter.variable} ${oldPrint.variable}`}>
         <a className="skip-link" href="#main">
           Skip to content
         </a>

@@ -187,7 +187,8 @@
       "completion": 10,
       "completionAsOf": "2026-11-18",
       "url": "https://leanpub.com/sbx-book",
-      "sources": ["sbx"]
+      "sources": ["sbx"],
+      "image": "/assets/sbx.webp"
     }
   ],
   "awards": [

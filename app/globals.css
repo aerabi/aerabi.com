@@ -1,12 +1,14 @@
 @charset "UTF-8";
 :root {
-  --paper: #fbfaf7;
-  --ink: #242423;
-  --muted: #62615d;
-  --rule: #d8d5cf;
-  --red: #a12c32;
-  --tint: #efede7;
+  --paper: #12100f;
+  --ink: #e8e0cc;
+  --muted: #bcb3a3;
+  --rule: #4a4035;
+  --red: #e3948c;
+  --tint: #1b1713;
   --serif: Georgia, 'Times New Roman', serif;
+  --gold: #c9a24a;
+  --crimson: #a3161a;
   --sans: Arial, Helvetica, sans-serif;
 }
 * {
@@ -57,7 +59,7 @@ h2 {
   font-family: var(--serif);
   font-weight: 400;
   line-height: 1.12;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.02em;
 }
 h2 {
   font-size: clamp(2rem, 4vw, 3rem);
@@ -94,14 +96,15 @@ li + li {
   left: 1rem;
   padding: 0.8rem 1rem;
   background: var(--ink);
-  color: white;
+  color: var(--paper);
   z-index: 10;
 }
 .skip-link:focus {
   top: 1rem;
 }
 .site-header {
-  border-top: 5px solid var(--red);
+  border-top: 4px solid var(--crimson);
+  background: #0e0c0b;
 }
 .header-inner {
   display: flex;
@@ -115,9 +118,10 @@ li + li {
   display: flex;
   align-items: center;
   gap: 0;
-  font-size: 1.8rem;
+  font-family: var(--font-blackletter), var(--serif);
+  font-size: 2.4rem;
   font-weight: 700;
-  letter-spacing: -0.07em;
+  letter-spacing: 0;
   text-decoration: none;
 }
 .wordmark-dot {
@@ -126,9 +130,11 @@ li + li {
 .brand-dot {
   width: 12px;
   height: 12px;
-  background: var(--red);
-  margin-right: 12px;
-  border-radius: 50%;
+  background: var(--crimson);
+  border: 1px solid var(--gold);
+  transform: rotate(45deg);
+  margin-right: 14px;
+  border-radius: 0;
 }
 .site-header nav {
   display: flex;
@@ -144,7 +150,7 @@ li + li {
   letter-spacing: 0.13em;
   text-transform: uppercase;
   font-weight: 700;
-  color: var(--red);
+  color: var(--gold);
   line-height: 1.6;
 }
 .hero {
@@ -155,11 +161,14 @@ li + li {
   gap: 70px;
 }
 .hero h1 {
-  font-size: clamp(3.2rem, 6.1vw, 5.3rem);
+  font-family: var(--font-blackletter), var(--serif);
+  font-size: clamp(3.8rem, 6.8vw, 6rem);
+  letter-spacing: 0;
   margin-block: 24px;
   line-height: 1.04;
 }
 .hero h1 em {
+  font-style: normal;
   color: var(--red);
   font-weight: 400;
 }
@@ -179,8 +188,13 @@ li + li {
 .portrait img {
   width: 100%;
   display: block;
-  background: #ece9e2;
-  border-radius: 50% 50% 4px 4px;
+  background: #28221c;
+  border-radius: 48% 48% 0 0 / 35% 35% 0 0;
+  border: 1px solid #88724d;
+  padding: 9px;
+  outline: 1px solid var(--rule);
+  outline-offset: 7px;
+  filter: saturate(0.78);
 }
 .portrait figcaption {
   display: flex;
@@ -200,8 +214,8 @@ li + li {
   margin-top: 28px;
 }
 .button {
-  background: var(--red);
-  color: white;
+  background: var(--crimson);
+  color: #fff3e1;
   padding: 12px 22px;
   display: inline-flex;
   gap: 22px;
@@ -209,10 +223,11 @@ li + li {
   text-decoration: none;
   font-size: 0.82rem;
   font-weight: 700;
-  border: 1px solid var(--red);
+  border: 1px solid #c86451;
+  box-shadow: inset 0 0 0 3px #78171a;
 }
 .button:hover {
-  background: #7f2227;
+  background: #81161a;
   color: white;
 }
 .text-link {
@@ -338,7 +353,7 @@ li + li {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  color: var(--ink);
+  color: #29231d;
 }
 .manuscript > span {
   font-size: 0.5rem;
@@ -352,7 +367,7 @@ li + li {
   font-weight: 400;
 }
 .manuscript em {
-  color: var(--red);
+  color: #8e3b39;
 }
 .section-lede {
   max-width: 700px;
@@ -407,8 +422,9 @@ li + li {
   font-size: 0.85rem;
 }
 .section-dark {
-  background: #242423;
-  color: var(--paper);
+  background: #0e0c0b;
+  color: var(--ink);
+  border-block: 1px solid var(--rule);
 }
 .section-dark p {
   color: #c3bfb9;
@@ -476,7 +492,7 @@ li + li {
 }
 .award-list li {
   padding-block: 18px;
-  border-bottom: 1px solid #cfcbc4;
+  border-bottom: 1px solid var(--rule);
   margin: 0;
 }
 .award-list li:first-child {
@@ -518,7 +534,8 @@ li + li {
   text-decoration: none;
 }
 .contact-section {
-  background: #eae5dd;
+  background: #241715;
+  border-top: 1px solid #694036;
 }
 .contact-section h2 {
   font-size: clamp(3rem, 6vw, 5rem);
@@ -530,7 +547,7 @@ li + li {
   font-size: clamp(1.25rem, 3vw, 2.4rem);
   text-decoration: none;
   padding-block: 28px;
-  border-bottom: 1px solid #c6bfb4;
+  border-bottom: 1px solid var(--rule);
   overflow-wrap: anywhere;
 }
 .contact-email span {
@@ -772,6 +789,59 @@ li + li {
 }
 .error-page {
   min-height: 60vh;
+}
+/* The game's old-print typography and ironwork, adapted for long-form reading. */
+h2,
+.pillars h3,
+.community-grid h3,
+.writing-grid > .publication-list h3 {
+  font-family: var(--font-old-print), var(--serif);
+  letter-spacing: 0;
+}
+.page-intro h1,
+.contact-section h2 {
+  font-family: var(--font-blackletter), var(--serif);
+  letter-spacing: 0;
+}
+.section-heading::before {
+  content: '';
+  display: block;
+  width: 42px;
+  height: 7px;
+  margin-bottom: 24px;
+  border-block: 1px solid var(--gold);
+  border-inline: 5px solid var(--gold);
+}
+.split-heading {
+  position: relative;
+  padding-top: 32px;
+}
+.split-heading::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.pillar-number {
+  color: var(--gold);
+  font-style: normal;
+  border: 1px solid #74603b;
+  display: inline-flex;
+  width: 38px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 48% 48% 0 0;
+}
+.credential-strip {
+  border-block-style: double;
+  border-block-width: 3px;
+}
+.book-cover {
+  filter: drop-shadow(4px 8px 8px #00000080);
+}
+::selection {
+  background: #8d292b;
+  color: #fff3e1;
 }
 @media (max-width: 1000px) {
   .hero {
@@ -1025,6 +1095,14 @@ li + li {
   }
 }
 @media print {
+  :root {
+    --paper: white;
+    --ink: black;
+    --muted: #333;
+    --red: #7f2227;
+    --gold: #333;
+    --rule: #aaa;
+  }
   body {
     background: white;
     color: black;
