@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { Insignia } from '@/components/insignia';
 import Link from 'next/link';
 import { identity, dateLabel } from '@/lib/identity';
 import { metadata, profileSchema } from '@/lib/seo';
@@ -8,59 +9,88 @@ export const generateMetadata = () => ({
   ...metadata("A'râbi, Mohammad-Ali: Engineer, Author, Advocate", identity.person.shortBio, '/'),
   title: { absolute: "A'râbi, Mohammad-Ali: Engineer, Author, Advocate" },
 });
+const cast = [
+  { name: 'Rothütle', slug: 'rothuetle', portrait: 'rothuetle' },
+  { name: 'The Valkyrie', slug: 'the-valkyrie', portrait: 'valkyrie' },
+  { name: 'Mina', slug: 'mina', portrait: 'mina' },
+];
+
 export default function Home() {
   const featuredVideo = identity.talks.find((talk) => talk.video)!;
   return (
     <>
       <JsonLd value={profileSchema('/', identity.person.name)} />
-      <section className="hero wrap" id="home">
-        <div className="hero-copy">
-          <p className="eyebrow">Engineer / Author / Advocate</p>
-          <h1>
-            {identity.person.name.slice(0, identity.person.name.lastIndexOf(' '))}
-            <br />
-            <em>{identity.person.name.slice(identity.person.name.lastIndexOf(' ') + 1)}.</em>
-          </h1>
-          <p className="hero-line">
-            Building software.
-            <br />
-            Making security understandable.
-          </p>
-          <p className="hero-description">{identity.person.shortBio}</p>
-          <div className="actions">
-            <Link className="button" href="/career">
-              Explore my work <span aria-hidden="true">↗</span>
-            </Link>
-            <Link className="text-link" href="/#contact">
-              Get in touch
-            </Link>
+      <section className="hero" id="home">
+        <div className="engraving" aria-hidden="true">
+          <i />
+          <i />
+          <i />
+          <i />
+        </div>
+        <div className="wrap">
+          <div className="hero-copy">
+            <p className="eyebrow">
+              Engineer <span>◆</span> Author <span>◆</span> Advocate
+            </p>
+            <h1>
+              {identity.person.name.slice(0, identity.person.name.lastIndexOf(' '))}
+              <br />
+              <em>{identity.person.name.slice(identity.person.name.lastIndexOf(' ') + 1)}</em>
+            </h1>
+            <p className="hero-line">
+              Building software.
+              <br />
+              Making security understandable.
+            </p>
+
+            <div className="actions">
+              <Link className="button" href="/career">
+                Explore my work <span aria-hidden="true">→</span>
+              </Link>
+              <Link className="button secondary" href="/#contact">
+                <Insignia name="letter" /> Get in touch
+              </Link>
+            </div>
           </div>
         </div>
-        <figure className="portrait">
-          <Image
-            src="/assets/portrait.webp"
-            alt={`${identity.person.name}, wearing his signature red fedora`}
-            width={720}
-            height={720}
-            priority
-            sizes="(max-width: 760px) 90vw, 440px"
-          />
-          <figcaption>
-            <span>Based in the Black Forest</span>
-            <span>Freiburg, Germany</span>
-          </figcaption>
-        </figure>
       </section>
-      <div className="credential-strip wrap">
-        <a href="https://www.docker.com/captains/mohammad-ali-arabi/">Docker Captain</a>
-        <span>Senior Software Engineer · JobRad</span>
-        <Link href="/#recognition">4 finalist nominations · DevOps Dozen 2026</Link>
+      <div className="credentials">
+        <div className="credential-strip wrap">
+          <a href="https://www.docker.com/captains/mohammad-ali-arabi/">
+            <Insignia name="anchor" />
+            Docker Captain
+          </a>
+          <span>
+            <Insignia name="gear" />
+            Senior Software Engineer · JobRad
+          </span>
+          <Link href="/#recognition">
+            <Insignia name="trophy" />4 finalist nominations · DevOps Dozen 2026
+          </Link>
+        </div>
       </div>
       <section id="about" className="section wrap">
-        <div className="section-heading">
-          <p className="eyebrow">01 / A connected practice</p>
-          <h2>Engineering is the starting point.</h2>
-          <p>{identity.person.longBio}</p>
+        <div className="biography">
+          <div className="section-heading">
+            <p className="eyebrow">01 / A connected practice</p>
+            <h2>Engineering is the starting point.</h2>
+            <p>{identity.person.shortBio}</p>
+            <p>{identity.person.longBio}</p>
+          </div>
+          <figure>
+            <Image
+              src="/assets/portrait.webp"
+              alt={identity.person.name}
+              width={310}
+              height={310}
+              sizes="(max-width:760px) 230px, 310px"
+            />
+            <figcaption>
+              Based in the Black Forest
+              <br />
+              Freiburg, Germany
+            </figcaption>
+          </figure>
         </div>
         <div className="pillars">
           {identity.pillars.map((pillar, index) => (
@@ -94,6 +124,23 @@ export default function Home() {
               <BookEntry key={book.id} book={book} />
             ))}
           </div>
+          <a
+            className="reading-feature"
+            href="https://containersecurity.dev/blog/docker-read-list-2026"
+          >
+            <Image
+              src="/assets/reading.webp"
+              width={1200}
+              height={675}
+              sizes="(max-width:760px) 95vw, 580px"
+              alt="Gord reading by the fire in the Black Forest"
+            />
+            <div>
+              <p className="eyebrow">From the reading list</p>
+              <h3>Best Docker Books of 2026</h3>
+              <span className="text-link">See the top six and bonus picks ↗</span>
+            </div>
+          </a>
         </div>
       </section>
       <section className="section wrap" id="speaking">
@@ -110,30 +157,39 @@ export default function Home() {
           Selected 2026 talks and hands-on sessions. Full abstracts, recordings, and workshop
           materials live on ContainerSecurity.dev.
         </p>
-        <div className="event-list" id="talks">
-          {identity.talks.map((talk) => (
-            <article className="event-row" key={talk.id}>
-              <div className="event-date">
-                <time dateTime={talk.date}>{dateLabel(talk.date)}</time>
-                <span>{talk.kind}</span>
-              </div>
-              <div>
-                <h3>
-                  <a href={talk.url}>{talk.title}</a>
-                </h3>
-                <p>
-                  {talk.event} · {talk.location}
-                </p>
-              </div>
-              <a
-                href={talk.url}
-                aria-label={`Details: ${talk.title} at ${talk.event}`}
-                className="row-arrow"
-              >
-                ↗
-              </a>
-            </article>
-          ))}
+        <div className="playbill">
+          <Image
+            src="/assets/stage.webp"
+            alt="Rothütle pointing into the audience at the opera house"
+            width={900}
+            height={1350}
+            sizes="(max-width:760px) 95vw, 420px"
+          />
+          <div className="event-list" id="talks">
+            {identity.talks.map((talk) => (
+              <article className="event-row" key={talk.id}>
+                <div className="event-date">
+                  <time dateTime={talk.date}>{dateLabel(talk.date)}</time>
+                  <span>{talk.kind}</span>
+                </div>
+                <div>
+                  <h3>
+                    <a href={talk.url}>{talk.title}</a>
+                  </h3>
+                  <p>
+                    {talk.event} · {talk.location}
+                  </p>
+                </div>
+                <a
+                  href={talk.url}
+                  aria-label={`Details: ${talk.title} at ${talk.event}`}
+                  className="row-arrow"
+                >
+                  ↗
+                </a>
+              </article>
+            ))}
+          </div>
         </div>
         <div className="actions">
           <a className="text-link" href="https://containersecurity.dev/talks">
@@ -158,6 +214,15 @@ export default function Home() {
       <section className="section section-dark" id="writing">
         <div className="wrap writing-grid">
           <div>
+            <a className="dispatch-cover" href={identity.newsletter.archive}>
+              <Image
+                src="/assets/dispatch.webp"
+                width={1024}
+                height={768}
+                sizes="(max-width:760px) 95vw, 530px"
+                alt="Docker Security Dispatch, issue 9. The Valkyrie and Rothütle inspect a shipping container."
+              />
+            </a>
             <p className="eyebrow">04 / Field notes</p>
             <h2>{identity.newsletter.title}</h2>
             <p className="section-lede">{identity.newsletter.description}</p>
@@ -203,24 +268,73 @@ export default function Home() {
             working implementations.
           </p>
         </div>
-        <div className="project-list">
-          {identity.projects.map((project) => (
-            <article key={project.id}>
-              <p className="eyebrow">{project.kind}</p>
-              <h3>
-                <a href={project.url}>{project.title} ↗</a>
-              </h3>
-              <p>{project.description}</p>
-            </article>
+        <div className="workbench">
+          <div>
+            <div className="project-list">
+              {identity.projects.map((project) => (
+                <article key={project.id}>
+                  <p className="eyebrow">{project.kind}</p>
+                  <h3>
+                    <a href={project.url}>{project.title} ↗</a>
+                  </h3>
+                  <p>{project.description}</p>
+                  {project.relatedArticle && (
+                    <a className="text-link" href={project.relatedArticle.url}>
+                      {project.relatedArticle.label} ↗
+                    </a>
+                  )}
+                </article>
+              ))}
+            </div>
+            <a className="text-link" href="https://github.com/aerabi">
+              More work on GitHub ↗
+            </a>
+          </div>
+          <figure className="comic">
+            <a href="/assets/opera.webp" aria-label="Open the opera comic at full size">
+              <Image
+                src="/assets/opera.webp"
+                width={1024}
+                height={1536}
+                sizes="(max-width:760px) 95vw, 435px"
+                alt="At the opera, Rothütle asks Schmidt to show him the scrolls. Schmidt replies, “Request denied.” The Valkyrie asks, “May I?” Rothütle replies, “By all means!”"
+              />
+            </a>
+            <figcaption>
+              At the opera · <a href="/assets/opera.webp">View full page ↗</a>
+            </figcaption>
+          </figure>
+        </div>
+        <div className="cast">
+          <div>
+            <p className="eyebrow">From the story world</p>
+            <h3>Black Forest Commandos</h3>
+            <a
+              className="text-link"
+              href="https://containersecurity.dev/wiki/black-forest-commandos"
+            >
+              Meet the team ↗
+            </a>
+          </div>
+          {cast.map(({ name, slug, portrait }) => (
+            <a key={slug} href={`https://containersecurity.dev/wiki/${slug}`}>
+              <span className={portrait}>
+                <Image
+                  src={`/assets/${portrait}.webp`}
+                  width={1086}
+                  height={1448}
+                  sizes="(max-width:760px) 100vw, 560px"
+                  alt=""
+                />
+              </span>
+              {name}
+            </a>
           ))}
         </div>
-        <a className="text-link" href="https://github.com/aerabi">
-          More work on GitHub ↗
-        </a>
       </section>
       <section className="section section-tinted" id="recognition">
         <div className="wrap recognition-grid">
-          <div>
+          <div className="honours">
             <p className="eyebrow">06 / Recognition</p>
             <h2>
               DevOps Dozen.
@@ -251,6 +365,14 @@ export default function Home() {
       </section>
       <section className="section wrap community-grid" id="meetups">
         <div>
+          <Image
+            className="woodland"
+            src="/assets/forest.webp"
+            width={1500}
+            height={1000}
+            sizes="(max-width:760px) 95vw, 600px"
+            alt="Gord and Rothütle on a lantern-lit trail in the Black Forest"
+          />
           <p className="eyebrow">07 / Close to home</p>
           <h2>A community in the Black Forest.</h2>
           <p>

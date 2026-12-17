@@ -348,8 +348,12 @@
       "title": "Security Immediate Plan",
       "description": "A TypeScript application and delivery pipeline demonstrating dependency controls, hardened images, attestations, and vulnerability gates.",
       "kind": "Public reference implementation",
-      "url": "https://github.com/ContainerSecurity-dev/sip",
-      "sources": ["sip-repo"]
+      "url": "https://containersecurity.dev/blog/sip",
+      "relatedArticle": {
+        "label": "SIP for Java",
+        "url": "https://containersecurity.dev/blog/sip-for-java"
+      },
+      "sources": ["sip-article", "sip-java-article"]
     },
     {
       "id": "commandos",
@@ -573,11 +577,10 @@
       "note": "Public repository; no license detected in GitHub metadata at audit time."
     },
     {
-      "id": "sip-repo",
-      "label": "SIP · source code",
+      "id": "sip-java-article",
+      "label": "SIP for Java",
       "kind": "self-published",
-      "url": "https://github.com/ContainerSecurity-dev/sip",
-      "note": "Public repository; no license detected in GitHub metadata at audit time."
+      "url": "https://containersecurity.dev/blog/sip-for-java"
     },
     {
       "id": "commandos-repo",

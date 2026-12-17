@@ -1,3 +1,4 @@
+import { Insignia } from '@/components/insignia';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import localFont from 'next/font/local';
@@ -35,7 +36,7 @@ export default function Layout({ children }: Readonly<{ children: React.ReactNod
         <header className="site-header">
           <div className="wrap header-inner">
             <Link href="/" className="wordmark">
-              <span className="brand-dot" aria-hidden="true" />
+              <span className="brand-hat" aria-hidden="true" />
               aerabi<span className="wordmark-dot">.</span>
             </Link>
             <nav aria-label="Main navigation">
@@ -45,7 +46,7 @@ export default function Layout({ children }: Readonly<{ children: React.ReactNod
               <Link href="/#speaking">Speaking</Link>
               <Link href="/press">Press</Link>
               <Link href="/#contact">
-                Contact <span aria-hidden="true">↗</span>
+                <Insignia name="letter" /> Contact
               </Link>
             </nav>
           </div>
