@@ -115,3 +115,26 @@ test('metadata, JSON-LD, legacy anchors, and route fallback', async ({ page, req
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/#main$/);
 });
+
+test('clockwork reverses with scroll and respects motion preferences', async ({ page }) => {
+  await page.goto('/');
+  const wheel = page.locator('use[href="#wheel"]').first();
+  const pinion = page.locator('use[href="#pinion"]').first();
+  const angle = (gear: typeof wheel) =>
+    gear.evaluate((node) => {
+      const matrix = new DOMMatrix(getComputedStyle(node).transform);
+      return Math.round((Math.atan2(matrix.b, matrix.a) * 180) / Math.PI);
+    });
+  await expect(wheel).toBeVisible();
+  await page.evaluate(() => window.scrollTo(0, 400));
+  await expect.poll(() => angle(wheel)).toBe(40);
+  await expect.poll(() => angle(pinion)).toBe(-55);
+  await page.evaluate(() => window.scrollTo(0, 200));
+  await expect.poll(() => angle(wheel)).toBe(20);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.reload();
+  await page.evaluate(() => window.scrollTo(0, 800));
+  await expect.poll(() => angle(wheel)).toBe(0);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(wheel).toBeHidden();
+});

@@ -1,0 +1,29 @@
+.frame {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.left,
+.right {
+  position: absolute;
+  /* Stay inside both the 1160px content gutter and the wider hero. */
+  width: clamp(40px, 50vw - 600px, min(6vw, 104px, 23vh));
+  filter: drop-shadow(0 3px 4px #000b);
+}
+.left {
+  left: 0;
+  top: 44%;
+  transform: translateY(-50%);
+}
+.right {
+  right: 0;
+  top: 61%;
+  transform: translateY(-50%) rotate(180deg);
+}
+@media (max-width: 1000px), print, (forced-colors: active) {
+  .frame {
+    display: none;
+  }
+}

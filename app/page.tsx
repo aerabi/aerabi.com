@@ -1,3 +1,4 @@
+import { Clockwork } from '@/components/clockwork';
 import Image from 'next/image';
 import { Insignia } from '@/components/insignia';
 import Link from 'next/link';
@@ -20,6 +21,7 @@ export default function Home() {
   return (
     <>
       <JsonLd value={profileSchema('/', identity.person.name)} />
+      <Clockwork />
       <section className="hero" id="home">
         <div className="engraving" aria-hidden="true">
           <i />
